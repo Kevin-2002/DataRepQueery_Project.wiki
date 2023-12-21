@@ -34,8 +34,11 @@
 
 ## http://localhost:3000/EditTrainer/65835a659b7994af963b9bf3
 ![image](https://github.com/KevinMcShaneG00/DataRepQueery_Project/assets/145587054/323885d6-5041-4f31-aebd-fc8749d994e6)
+### This is the edit page before putting anything in, it shows you what the trainer details are before you type.
 
+### This is an example of editing a profile.
+### This is before.
 ![image](https://github.com/KevinMcShaneG00/DataRepQueery_Project/assets/145587054/f3a553c6-6243-4742-b888-288f2bfa6c42)
-
+### This is after.
 ![image](https://github.com/KevinMcShaneG00/DataRepQueery_Project/assets/145587054/337f43b7-660f-4e71-8d45-79c5fa4c65c1)
 

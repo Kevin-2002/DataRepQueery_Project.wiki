@@ -19,3 +19,23 @@
 ### in the PC page all the pokemon you've caught can be seen, if you press the release button, you set your pokémon free and they won't be there anymore
 
 # Section 2: The Trainer Section.
+
+## http://localhost:3000/addTrainer
+![image](https://github.com/KevinMcShaneG00/DataRepQueery_Project/assets/145587054/bb8cf851-6a34-43a4-afb6-8734321844af)
+
+### Make your own profile and document your name, favourite pokemon and current mood on this page!
+![image](https://github.com/KevinMcShaneG00/DataRepQueery_Project/assets/145587054/30050eff-0e5f-418a-ab06-e578a94825a3)
+
+
+## http://localhost:3000/viewAllTrainers
+![image](https://github.com/KevinMcShaneG00/DataRepQueery_Project/assets/145587054/7a662f02-c648-40ab-81b5-b8c1a7e44ef1)
+
+### See everyone's trainer profile. This page also has an edit and delete button.
+
+## http://localhost:3000/EditTrainer/65835a659b7994af963b9bf3
+![image](https://github.com/KevinMcShaneG00/DataRepQueery_Project/assets/145587054/323885d6-5041-4f31-aebd-fc8749d994e6)
+
+![image](https://github.com/KevinMcShaneG00/DataRepQueery_Project/assets/145587054/f3a553c6-6243-4742-b888-288f2bfa6c42)
+
+![image](https://github.com/KevinMcShaneG00/DataRepQueery_Project/assets/145587054/337f43b7-660f-4e71-8d45-79c5fa4c65c1)
+

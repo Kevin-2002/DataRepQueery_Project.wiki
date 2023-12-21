@@ -9,7 +9,7 @@
 ### This page shows all 400 of the available pokemon on this website.
 
 ## http://localhost:3000/encounter - This encounter page!
-![image](https://github.com/KevinMcShaneG00/DataRepQueery_Project/assets/145587054/e4713580-013a-4e39-8cba-adbfb4e637cd)
+![image](https://github.com/KevinMcShaneG00/DataRepQueery_Project/assets/145587054/45af0d22-ac6f-4729-8d4d-1e5a31871103)
 
 ### This is where you can catch your own pokémon, whichever one shows up is up to chance!
 

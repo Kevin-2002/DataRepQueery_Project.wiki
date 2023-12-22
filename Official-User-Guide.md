@@ -1,6 +1,10 @@
 # Welcome to the official pokémon project user guide!
 ### Here is a run down on what the website is and how it works.
 
+# Navigation:
+### To travel to the different parts of the website click the drop-down menu in the navigation bar as shown in the image bellow
+![image](https://github.com/KevinMcShaneG00/DataRepQueery_Project/assets/145587054/330347c2-f0e3-40f6-9d82-3143031ac0b2)
+
 # Section 1: The Pokémon Section.
 
 ## http://localhost:3000/ - This is the pokédex page!
